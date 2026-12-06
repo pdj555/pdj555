@@ -1,13 +1,11 @@
-<p align="center">
-  <strong>Preston Jones</strong><br/>
-  <a href="https://pdj.dev">pdj.dev</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:p@pdj.dev">p@pdj.dev</a>
-</p>
+# Preston Jones
 
-<br/>
+I build production AI agents. My open-source work focuses on how to tell whether they actually did the job.
 
-<p align="center">
-  <a href="https://github.com/pdj555/agent-harness">agent-harness</a><br/>
-  <a href="https://github.com/pdj555/hard-rag-evals">hard-rag-evals</a><br/>
-  <a href="https://github.com/pdj555/monte-carlo">monte-carlo</a><br/>
-  <a href="https://github.com/pdj555/ethereum-blocks">ethereum-blocks</a>
-</p>
+[Website](https://pdj.dev) · [Résumé](https://pdj.dev/resume) · [Email](mailto:p@pdj.dev)
+
+## Selected work
+
+- [Agent Harness](https://github.com/pdj555/agent-harness): Independent review for coding agents. On a controlled set of 27 faulty changes, every change passed the project tests; executable specifications caught all 27.
+- [Hard RAG Evals](https://github.com/pdj555/hard-rag-evals): 42 cases across 14 failure modes for agents that answer from documents and cite their sources.
+- [Humanity’s List](https://humanity-list.pdj.dev/): A daily research newspaper with a [public evidence standard](https://humanity-list.pdj.dev/standard).
