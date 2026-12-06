@@ -2,7 +2,7 @@
 
 I build production AI agents. My open-source work focuses on how to tell whether they actually did the job.
 
-[Website](https://pdj.dev) · [Résumé](https://pdj.dev/resume) · [Email](mailto:p@pdj.dev)
+[Website](https://pdj.dev) · [Résumé](https://pdj.dev/resume) · [Hugging Face](https://huggingface.co/pdj555) · [Email](mailto:p@pdj.dev)
 
 ## Selected work
 
