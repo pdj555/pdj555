@@ -6,8 +6,8 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/pdj555/agent-harness">agent-harness</a><br/>
-  <a href="https://github.com/pdj555/hard-rag-evals">hard-rag-evals</a><br/>
-  <a href="https://github.com/pdj555/monte-carlo">monte-carlo</a><br/>
-  <a href="https://github.com/pdj555/ethereum-blocks">ethereum-blocks</a>
+  <a href="https://agent-harness-six.vercel.app/">agent-harness</a><br/>
+  <a href="https://hard-rag-evals.vercel.app/site/index.html">hard-rag-evals</a><br/>
+  <a href="https://monte-carlo.pdj.dev/">monte-carlo</a><br/>
+  <a href="https://ethereum-blocks.pdj.dev/">ethereum-blocks</a>
 </p>
