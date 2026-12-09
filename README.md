@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://agent-harness-six.vercel.app/">agent-harness</a><br/>
-  <a href="https://hard-rag-evals.vercel.app/site/index.html">hard-rag-evals</a><br/>
+  <a href="https://hard-rag-evals.vercel.app/">hard-rag-evals</a><br/>
   <a href="https://monte-carlo.pdj.dev/">monte-carlo</a><br/>
   <a href="https://ethereum-blocks.pdj.dev/">ethereum-blocks</a>
 </p>
