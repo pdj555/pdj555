@@ -1,13 +1,7 @@
-<p align="center">
-  <strong>Preston Jones</strong><br/>
-  <a href="mailto:p@pdj.dev">p@pdj.dev</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pdj.dev">pdj.dev</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://huggingface.co/pdj555">Hugging Face</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://blog.pdj.dev">Writing</a>
-</p>
+[Pallara](https://pallara.xyz)\
+[agent-harness](https://agent-harness-six.vercel.app/)\
+[hard-rag-evals](https://hard-rag-evals.vercel.app/site/index.html)\
+[keel](https://pdj.dev/work/keel)\
+[mastra-scorer-bugs](https://github.com/pdj555/mastra-scorer-bugs)
 
-<br/>
-
-<p align="center">
-  <a href="https://pallara.xyz">Pallara</a><br/>
-  <a href="https://agent-harness-six.vercel.app/">agent-harness</a><br/>
-  <a href="https://hard-rag-evals.vercel.app/site/index.html">hard-rag-evals</a><br/>
-  <a href="https://pdj.dev/work/keel">keel</a>
-</p>
+[p@pdj.dev](mailto:p@pdj.dev) · [Writing](https://blog.pdj.dev)
