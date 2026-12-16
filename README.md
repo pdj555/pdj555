@@ -11,3 +11,9 @@
   <a href="https://pdj.dev/work/keel">keel</a><br/>
   <a href="https://github.com/pdj555/mastra-scorer-bugs">mastra-scorer-bugs</a>
 </p>
+
+<br/>
+
+<p align="center">
+  Founder of <a href="https://pallara.xyz">Pallara</a>: when Texas large loads actually get power. <a href="https://research.pallara.xyz">Research</a>
+</p>
