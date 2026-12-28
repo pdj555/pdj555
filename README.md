@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://pallara.xyz">Pallara</a><br/>
-  <a href="https://agent-harness-six.vercel.app/">agent-harness</a><br/>
+  <a href="https://agent-harness.pdj.dev/">agent-harness</a><br/>
   <a href="https://hard-rag-evals.vercel.app/site/index.html">hard-rag-evals</a><br/>
   <a href="https://pdj.dev/work/keel">keel</a>
 </p>
